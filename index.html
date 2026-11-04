@@ -368,48 +368,36 @@
       years: "2016 – 2019",
       org: "PwC Advisory Services",
       place: "Türkiye",
-      title: "The analyst years",
-      teaser: "Learning the work from the bottom, and the first time the engineering degree came in useful.",
+      title: "Forensic technology and transaction analytics",
       body: [
-        "I started in forensics advisory. Acquisition and analysis of company and employee computers and mail systems, chain of custody, building the picture of what someone had actually done. Transaction analytics on M&amp;A deals alongside it.",
-        "Mostly these were the years of learning how the work gets done. How an engagement is scoped, how evidence has to hold up when someone contests it, how to write something a partner will put their name on.",
-        "The engineering background showed up early too. Another PwC team needed three separate valuation models to produce one consistent output, so I built them a tool that did it."
+        "I started in forensic technology, handling digital and financial evidence for corporate disputes and running data analysis for M&amp;A due diligence. My engineering background helped: I built internal tools that standardized our valuation models and pulled scattered financial data into one consistent set of figures."
       ]
     },
     {
       years: "2019 – 2023",
       org: "PwC Advisory Services",
       place: "Türkiye &amp; Europe",
-      title: "Investigations",
-      teaser: "Manager at year five, my own cases, and a secondment abroad.",
+      title: "Corporate investigations and commercial disputes",
       body: [
-        "Made manager at year five, which meant the cases became mine to run. Embezzlement, kickbacks, procurement fraud. I went from handing findings to a partner to presenting them myself, to lawyers and audit committees.",
-        "A couple of disputes too, where the records were incomplete and we had to work out what could still be defended.",
-        "Then a secondment abroad, on a global consumer goods company rebuilding how it sells. First time I saw a business from the inside rather than after something had gone wrong."
+        "I moved on to leading investigations into fraud, asset misappropriation and large contractual disputes, mostly for industrial and energy companies. My role shifted from doing the analysis to owning the client relationship and presenting findings to general counsel and audit committees. Early in this period I also took an international secondment supporting the commercial transformation of a global consumer goods company. It showed me how a large business is organized and run from the inside."
       ]
     },
     {
       years: "2023 – 2025",
       org: "Axon Partners Group",
       place: "Gulf Region",
-      title: "Building things instead",
-      teaser: "Leaving PwC to build things rather than reconstruct them.",
+      title: "Regulatory strategy and market design",
       body: [
-        "I left PwC to build things. Plans, models, a product line. Work where something exists at the end that did not exist before.",
-        "A regulator in the Gulf needed to know what a new artificial intelligence regulation would cost the industries it applied to, before writing it. Regulatory impact assessment. The method they had was generic, so we rebuilt it, then built the cost model underneath it.",
-        "I was also put on a project to design what an advisory firm sells, which meant working out the product itself rather than the structure around it."
+        "At Axon my work moved upstream, from reviewing decisions after the fact to shaping them before they were made. I advised regulators across the GCC on how rules for AI and other emerging technologies would reshape their markets, building the economic case that guided policy choices ahead of implementation. In parallel, I worked with state-backed technology companies on commercial strategy, repositioning their advisory offering around where demand was heading and what the organization could credibly deliver."
       ]
     },
     {
       years: "2025 – 2026",
       org: "Axon Partners Group",
       place: "Gulf Region",
-      title: "Making it work",
-      teaser: "A government, a regulator, and a consortium who needed to land on the same answer.",
+      title: "Strategic program leadership and regulatory reform",
       body: [
-        "A national programme running about a year late, with a government, a second authority, and a consortium of global technology firms involved. My role on paper was quality assurance. In practice a lot of the work was getting the three of them to the same answer.",
-        "I had no authority over most of the people in it, so it came down to keeping track of where everything actually stood and making that useful to people.",
-        "A law modernisation for another Gulf regulator ran alongside it, mostly arguments about which decisions belong in legislation and which belong further down."
+        "I took on government digital transformation programs that had lost momentum, each spanning government bodies, sector regulators and international technology partners. My role was to restore a shared direction. That meant giving senior government stakeholders a clear picture of where things stood, aligning institutions with competing priorities, and moving decisions forward through influence rather than formal authority. I also advised public authorities on modernizing their regulatory frameworks, including how responsibilities should be divided between primary legislation and the regulations that implement it."
       ]
     }
   ];
@@ -457,7 +445,7 @@
             <span class="chapter-place">${c.place}</span>
           </span>
           <span class="chapter-title">${c.title}</span>
-          <span class="chapter-teaser">${c.teaser}</span>
+          ${c.teaser ? `<span class="chapter-teaser">${c.teaser}</span>` : ''}
         </span>
       </button>
       <div class="chapter-body">
