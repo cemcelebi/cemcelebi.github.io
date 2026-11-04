@@ -203,6 +203,12 @@
     font-size:1.12rem; font-weight:500; margin:0;
   }
 
+  .pub-title a{
+    color:var(--ink); text-decoration:none;
+    border-bottom:1px solid var(--line);
+  }
+  .pub-title a:hover{ color:var(--accent); border-color:var(--accent); }
+
   .pub-meta{
     font-family:'IBM Plex Mono', monospace;
     font-size:0.71rem; color:var(--muted); margin-top:5px;
@@ -410,6 +416,12 @@
 
   const publications = [
     {
+      title: "Enterprise Software After AI Agents: Who Gains Bargaining Power",
+      meta: "Personal essay · October 21, 2026",
+      link: "Enterprise_Software_After_AI_Agents.pdf",
+      note: "Enterprise software vendors are more likely to lose pricing power than to lose customers. Using Salesforce as the main case, I look at why existing clients are hard to dislodge, how AI-native challengers such as Attio, Rillet and Sierra are competing for new deployments instead, and what it would take for the model to really break: the system of record staying with the incumbent while agents nobody owns take over the system of engagement."
+    },
+    {
       title: "AI vs AI: How artificial intelligence can enhance and threaten cybersecurity",
       meta: "Axon Partners Group · April 2024",
       note: "AI cuts both ways in security. It makes defences stronger, and it also gives attackers a way through measures that used to hold. The part I find most useful is the question of what happens when you lean on it too heavily, and what false positives and false negatives cost you once you have."
@@ -475,8 +487,11 @@
   publications.forEach(p => {
     const el = document.createElement('div');
     el.className = 'pub';
+    const titleHtml = p.link
+      ? `<a href="${p.link}" target="_blank" rel="noopener">${p.title}</a>`
+      : p.title;
     el.innerHTML = `
-      <div class="pub-title">${p.title}</div>
+      <div class="pub-title">${titleHtml}</div>
       <div class="pub-meta">${p.meta}</div>
       <p class="pub-note">${p.note}</p>
     `;
